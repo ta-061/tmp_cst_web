@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      Content Security Policy (CSP)
+      -------------------------------
+      This is an example CSP meta tag. For production, it is strongly recommended to
+      send the CSP header from the server instead of using a meta tag.
+      This allows for more flexibility, such as using 'nonce' for scripts/styles
+      and enabling reporting endpoints.
+
+      The policy below is a template based on the requirements.
+      It should be reviewed and adapted to the specific needs of the production environment.
+
+      Example production policy (deliver as HTTP header):
+      default-src 'self';
+      img-src 'self' data: https:;
+      font-src 'self';
+      style-src 'self';
+      script-src 'self';
+      connect-src 'self' https://*.amazonaws.com https://*.amazoncognito.com;
+      frame-ancestors 'none';
+      base-uri 'self';
+      form-action 'self';
+      object-src 'none';
+      report-uri /csp-violations;
+
+      Note for preview iframe:
+      The page that hosts the preview iframe will need to adjust its CSP.
+      Specifically, the 'frame-ancestors' directive must be set to the origin
+      of this admin UI. For example:
+      frame-ancestors https://admin.university.ac.jp;
+    -->
+    <title>University Admin UI</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
